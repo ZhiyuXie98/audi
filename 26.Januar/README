@@ -1,1 +1,5 @@
-
+AUDI通信测试于2026年1月26日成功！
+此文件夹中包含了之后所需要的证书文件，其中：
+1. server certificate_new对应的是Mapdtudio中上传的CA.crt
+2. key文件对应的是server.key
+3. 802x-04对应的是server.crt
